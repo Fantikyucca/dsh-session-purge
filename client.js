@@ -7,7 +7,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: 'dsh-session-purge',
+  id: '@fantikyucca/dsh-session-purge',
   factory: (require) => {
     const module = { exports: {} }
     const exports = module.exports

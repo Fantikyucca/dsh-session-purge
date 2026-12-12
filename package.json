@@ -1,6 +1,6 @@
 {
-  "name": "dsh-session-purge",
-  "version": "0.1.1",
+  "name": "@fantikyucca/dsh-session-purge",
+  "version": "0.1.2",
   "description": "Delete sidebar sessions from the context menu with real on-disk removal, plus a model-facing tool that purges sessions untouched for N days. No recycle bin: sensitive conversations really leave the disk.",
   "type": "module",
   "main": "index.js",

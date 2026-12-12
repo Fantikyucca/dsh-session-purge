@@ -1,4 +1,4 @@
-# dsh-session-purge · 会话删除
+# @fantikyucca/dsh-session-purge · 会话删除
 
 删除 DeepSeek Harness 左侧会话列表里的会话：右键菜单点“删除会话” → 确认 → 真正从磁盘删除，
 不是只从列表里隐藏。另带一个给模型用的 `session_cleanup` 工具，可按“超过 N 天没动过”批量清理旧会话
