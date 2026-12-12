@@ -21,9 +21,9 @@
       },
       "icon": "icon.svg",
       "author": "Fantikyucca",
-      "homepage": "https://github.com/Fantikyucca/dsh-session-delete#readme",
+      "homepage": "https://github.com/Fantikyucca/dsh-session-purge#readme",
       "repository": {
-        "url": "https://github.com/Fantikyucca/dsh-session-delete"
+        "url": "https://github.com/Fantikyucca/dsh-session-purge"
       },
       "versions": [
         {
@@ -31,7 +31,7 @@
           "publishTimestamp": 1797087768,
           "source": {
             "type": "git",
-            "url": "https://github.com/Fantikyucca/dsh-session-delete",
+            "url": "https://github.com/Fantikyucca/dsh-session-purge",
             "commit": "651be8af609dcf48971ceba6759d2d51f0beef16"
           },
           "engines": {
