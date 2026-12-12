@@ -1,5 +1,5 @@
 /**
- * dsh-session-delete — client half.
+ * dsh-session-purge — client half.
  *
  * Adds "删除会话" to the sidebar session context menu. The item opens a self-contained confirm
  * dialog (plain DOM, themed with the app's --dsw-alias-* variables), then calls the host route and
@@ -7,7 +7,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: 'dsh-session-delete',
+  id: 'dsh-session-purge',
   factory: (require) => {
     const module = { exports: {} }
     const exports = module.exports
