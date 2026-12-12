@@ -10,9 +10,9 @@
   },
   "plugins": [
     {
-      "name": "dsh-session-delete",
+      "name": "dsh-session-purge",
       "title": {
-        "en": "Session Delete",
+        "en": "Session Purge",
         "zh": "会话删除"
       },
       "description": {
@@ -27,12 +27,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1797084388,
+          "version": "0.1.1",
+          "publishTimestamp": 1797086806,
           "source": {
             "type": "git",
             "url": "https://github.com/Fantikyucca/dsh-session-delete",
-            "commit": "67c6eb3e9bf0b87f453790e1e5ee36cf3ae22fb6"
+            "commit": "8d556ed603876b08f720d6a8387978edd3698f1e"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
