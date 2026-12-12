@@ -1,0 +1,12 @@
+# dsh-session-delete bundle patch
+#
+# Installed through the official channel:
+#
+#   dsh plugin --profile <name> add dsh-session-delete@<version>
+#
+# `dsh plugin add` appends this package to `dsh.profile.bundles`, and the
+# profile boot merges this single `insert` row (host half) while the package's
+# `dsh.client` declaration loads the client half in the Web GUI.
+- insert:
+    - id: session-delete
+      name: 'dsh-session-delete'
