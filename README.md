@@ -75,3 +75,7 @@ plugin_manager install_bundle  target: file:C:/path/to/dsh-session-delete
 - DSH `>= 0.2.2-rc.5`。
 - 宿主端用 `ctx.get('sessionPersistence').root` 定位会话目录（`DSH_HOME` 或 `~/.dsh/sessions`）。
 - 客户端只用 `contextMenus` / `sessions` / `locale` 三个客户端服务和原生 DOM，不依赖 primitives 的 React 组件。
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
